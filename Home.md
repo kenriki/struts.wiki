@@ -33,3 +33,6 @@ $ git log --grep=検索文字列
 
 ## 気をつけて！Git for Windowsにおける改行コード   
 [https://qiita.com/uggds/items/00a1974ec4f115616580](https://qiita.com/uggds/items/00a1974ec4f115616580)
+
+## git管理しているものだけを納品する  
+[https://qiita.com/ukaznil/items/e09b7899758c991ba176](https://qiita.com/ukaznil/items/e09b7899758c991ba176)
