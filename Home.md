@@ -31,4 +31,5 @@ $ git log --author=検索文字列
 $ git log --grep=検索文字列
 ```
 
-
+## 気をつけて！Git for Windowsにおける改行コード   
+[https://qiita.com/uggds/items/00a1974ec4f115616580](https://qiita.com/uggds/items/00a1974ec4f115616580)
