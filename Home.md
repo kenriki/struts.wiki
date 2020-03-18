@@ -1,5 +1,8 @@
 # gitについて
 
+## 前回作成したgitのwikiメモ  
+[https://github.com/kenriki/spring/wiki/](https://github.com/kenriki/spring/wiki/%E4%BB%95%E4%BA%8B%E3%83%A1%E3%83%A2%E7%94%A8%E3%80%80Git%E3%81%AE%E4%B8%96%E7%95%8C)
+
 ## git log、git diff、git showでの日本語の文字化けをまとめて対策  
 
 ```cmd
