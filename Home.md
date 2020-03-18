@@ -19,4 +19,16 @@ git config --global core.pager "less -cm"
   quotepath = false
 
 ```
+## コミットしたユーザーで検索  
+```vim
+
+$ git log --author=検索文字列
+
+```
+
+## コミットメッセージで検索  
+```vim
+$ git log --grep=検索文字列
+```
+
 
