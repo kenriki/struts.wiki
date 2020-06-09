@@ -8,6 +8,9 @@
 
 [https://www.google.com/amp/s/blog.sin-tanaka.com/amp/posts/190613/](https://www.google.com/amp/s/blog.sin-tanaka.com/amp/posts/190613/)
 
+> git pull と git pull –rebase の違いって？図を交えて説明します！  
+[https://kray.jp/blog/git-pull-rebase/](https://kray.jp/blog/git-pull-rebase/)
+
 ## git log、git diff、git showでの日本語の文字化けをまとめて対策  
 
 ```cmd
