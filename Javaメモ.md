@@ -11,5 +11,7 @@
 ## Hibernate構成図
 ![hibernate1](https://www.techscore.com/page_attachments/0000/0663/hibernate_cfg.gif)
 
+## struts2
+[チュートリアル](http://gpsoft.dip.jp/hiki/?Struts2%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%28%E5%89%8D%E5%8D%8A%29)
 
 
