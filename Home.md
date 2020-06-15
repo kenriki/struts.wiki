@@ -1,3 +1,7 @@
+
+# findebugs 使い方
+[http://findbugs.sourceforge.net/ja/manual/eclipse.html](http://findbugs.sourceforge.net/ja/manual/eclipse.html)
+
 # gitについて
 
 ## 前回作成したgitのwikiメモ  
