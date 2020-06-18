@@ -1,5 +1,9 @@
 ## Hibernateマッピングファイル→Javaソース自動生成 
 
+> Hibernate Tools の最も強力な機能は、ドメイン モデル クラスと Hibernate マッピング ファイル、アポイントト EJB3 エンティティ Bean、HTML ドキュメント、あるいは JBoss Seam アプリケーション全体を数秒で生成できるデータベース リバース エンジニアリング ツール
+
+> Hibernate ツールには、スキーマ生成、マッピング生成、または Java コード生成をビルドの一部として実行できる統合 Ant タスクが含まれています。
+
 [参考1](http://blog.livedoor.jp/haru860/archives/14317965.html)
 
 [参考2](https://www.techscore.com/tech/Java/Others/Hibernate/02-2/)
