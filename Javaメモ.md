@@ -18,7 +18,9 @@
 ![hibernate1](https://www.techscore.com/page_attachments/0000/0663/hibernate_cfg.gif)
 
 ## struts2
-[チュートリアル](http://gpsoft.dip.jp/hiki/?Struts2%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%28%E5%89%8D%E5%8D%8A%29)
+[参考1](http://gpsoft.dip.jp/hiki/?Struts2%E3%81%AE%E3%83%81%E3%83%A5%E3%83%BC%E3%83%88%E3%83%AA%E3%82%A2%E3%83%AB%28%E5%89%8D%E5%8D%8A%29)
+
+[参考2](https://sites.google.com/site/soracane/home/struts2nitsuite/struts2no-ji-ben-gai-nian-struts2no-yi-ge-chu-lifuro)
 
 ## 参考リンク集
 > 君の継承の使い方は間違っている
