@@ -8,6 +8,8 @@
 
 [参考4](https://spring.pleiades.io/spring-framework/docs/5.2.x/javadoc-api/org/springframework/orm/hibernate5/HibernateTemplate.html)
 
+[参考5](https://muimi.com/j/hibernate/devprocess.html)
+
 ## Hibernate構成図
 ![hibernate1](https://www.techscore.com/page_attachments/0000/0663/hibernate_cfg.gif)
 
