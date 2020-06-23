@@ -22,6 +22,8 @@
 
 [参考2](https://sites.google.com/site/soracane/home/struts2nitsuite/struts2no-ji-ben-gai-nian-struts2no-yi-ge-chu-lifuro)
 
+[参考3](http://si.comp.ae.keio.ac.jp/web_app_dev_material/app/framework/framework_list/index.html)
+
 ## 参考リンク集
 > 君の継承の使い方は間違っている
 [https://qiita.com/tonluqclml/items/c0110098722763caa556](https://qiita.com/tonluqclml/items/c0110098722763caa556)
